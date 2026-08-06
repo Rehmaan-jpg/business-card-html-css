@@ -58,3 +58,41 @@ p  {
     height: 120px;
     object-fit: cover;
 }
+
+.card button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    background-color: darkblue;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background-color: navy;
+    transform: scale(1.05);
+}
+
+body.dark {
+    background-color: #222;
+}
+
+body.dark .card {
+    background-color: #333;
+    color: white;
+}
+
+#skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+#skills li {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 15px;
+}
